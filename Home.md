@@ -2,7 +2,7 @@ We are developing a decentralized market to reward developers and leverage the w
 
 # Repo Organization
 
-This repo has the User Documentation for the issue market project.
+This repo has the [User Documentation](https://mvscorg.github.io/mozdm-design/) for the issue market project.
 
 See the web2 and web3 apps for the code.
 
